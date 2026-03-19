@@ -1,2 +1,3 @@
-# advanced-news-aggregator-ya44
-Automated issue comment bot repository
+# Advanced News Aggregator Ya44
+
+Automated issue comment bot repository.
